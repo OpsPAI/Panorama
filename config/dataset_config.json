@@ -1,0 +1,18 @@
+{
+    "data_path": "./dataset/data_alibaba_60.npz",
+    "graph_path": "./dataset/dynamic_graph.npz",
+    "adj_mx_path": "./dataset/adj_mx.npz",
+    "ebd_mx_path": "./dataset/ebd_mx.npz",
+    "rid_mx_path": "./dataset/rid_mx_.npz",
+    "input_window": 12,
+    "output_window": 1,
+    "train_rate": 0.6,
+    "eval_rate": 0.3,
+    "input_dim": 4,
+    "output_dim": 1,
+    "scaler_type": "standard",
+    "batch_size": 4,
+    "num_workers": 0,
+    "pad_with_last_sample": false,
+    "distributed": false
+}

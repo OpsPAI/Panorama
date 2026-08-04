@@ -1,0 +1,10 @@
+{
+    "prometheus_host": "http://localhost:30224",
+    "base_url": "http://localhost:30224/api/v1/query?query=",
+    "namespace": "default",
+    "services": ["ts-route-service", "ts-travel-plan-service", "ts-assurance-service", "ts-execute-service", "ts-inside-payment-service", "ts-config-service", "ts-food-service", "ts-food-map-service", "ts-consign-price-service", "ts-payment-service", "ts-preserve-service", "ts-user-service", "ts-auth-service", "ts-price-service", "ts-contacts-service", "ts-security-service", "ts-order-service", "ts-rebook-service", "ts-ticketinfo-service", "ts-order-other-service", "ts-station-service", "ts-basic-service", "ts-preserve-other-service", "ts-cancel-service", "ts-ui-dashboard", "ts-travel-service", "ts-route-plan-service", "ts-train-service", "ts-travel2-service", "ts-admin-basic-info-service", "ts-consign-service", "ts-notification-service", "ts-seat-service"],
+    "times": ["2025-05-14 12:14:19", "2025-05-14 12:19:20"],
+    "metrics": ["pod", "cpu", "res", "req"],
+    "interval": 30,
+    "save_dir": "./metrics/train_data/"
+}

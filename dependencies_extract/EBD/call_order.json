@@ -1,0 +1,231 @@
+{
+    "ts-auth-service.default": {},
+    "ts-admin-basic-info-service.default": {},
+    "ts-config-service.default": {},
+    "ts-travel-plan-service.default": {
+        "ts-route-plan-service.default": [
+            "ts-station-service.default"
+        ],
+        "ts-station-service.default": [
+            "ts-ticketinfo-service.default"
+        ],
+        "ts-ticketinfo-service.default": [
+            "ts-ticketinfo-service.default",
+            "ts-seat-service.default"
+        ],
+        "ts-seat-service.default": [
+            "ts-ticketinfo-service.default"
+        ]
+    },
+    "ts-ticketinfo-service.default": {},
+    "ts-basic-service.default": {
+        "ts-station-service.default": [
+            "ts-station-service.default",
+            "ts-train-service.default"
+        ],
+        "ts-train-service.default": [
+            "ts-route-service.default"
+        ],
+        "ts-route-service.default": [
+            "ts-price-service.default"
+        ],
+        "ts-price-service.default": [
+            "ts-station-service.default"
+        ]
+    },
+    "ts-station-service.default": {},
+    "ts-route-plan-service.default": {
+        "ts-travel-service.default": [
+            "ts-travel2-service.default"
+        ],
+        "ts-travel2-service.default": [
+            "ts-travel-service.default"
+        ]
+    },
+    "ts-travel-service.default": {
+        "ts-ticketinfo-service.default": [
+            "ts-order-service.default",
+            "ts-seat-service.default",
+            "ts-ticketinfo-service.default",
+            "ts-route-service.default"
+        ],
+        "ts-route-service.default": [
+            "ts-ticketinfo-service.default",
+            "ts-route-service.default"
+        ],
+        "ts-order-service.default": [
+            "ts-ticketinfo-service.default"
+        ],
+        "ts-seat-service.default": [
+            "ts-ticketinfo-service.default",
+            "ts-train-service.default"
+        ]
+    },
+    "ts-route-service.default": {},
+    "ts-travel2-service.default": {
+        "ts-ticketinfo-service.default": [
+            "ts-order-other-service.default",
+            "ts-ticketinfo-service.default",
+            "ts-route-service.default",
+            "ts-seat-service.default"
+        ],
+        "ts-route-service.default": [
+            "ts-ticketinfo-service.default",
+            "ts-route-service.default"
+        ],
+        "ts-order-other-service.default": [
+            "ts-ticketinfo-service.default"
+        ],
+        "ts-seat-service.default": [
+            "ts-ticketinfo-service.default",
+            "ts-train-service.default"
+        ],
+        "ts-train-service.default": [
+            "ts-route-service.default"
+        ]
+    },
+    "ts-order-service.default": {},
+    "ts-train-service.default": {},
+    "ts-price-service.default": {},
+    "ts-seat-service.default": {
+        "ts-travel-service.default": [
+            "ts-order-service.default",
+            "ts-config-service.default"
+        ],
+        "ts-order-service.default": [
+            "ts-travel-service.default"
+        ],
+        "ts-travel2-service.default": [
+            "ts-order-other-service.default",
+            "ts-config-service.default"
+        ],
+        "ts-order-other-service.default": [
+            "ts-travel2-service.default"
+        ]
+    },
+    "ts-assurance-service.default": {},
+    "ts-food-service.default": {
+        "ts-food-map-service.default": [
+            "ts-travel-service.default"
+        ],
+        "ts-travel-service.default": [
+            "ts-station-service.default"
+        ],
+        "ts-station-service.default": [
+            "ts-food-map-service.default",
+            "ts-station-service.default"
+        ]
+    },
+    "ts-food-map-service.default": {},
+    "ts-contacts-service.default": {},
+    "ts-preserve-service.default": {
+        "ts-security-service.default": [
+            "ts-contacts-service.default"
+        ],
+        "ts-contacts-service.default": [
+            "ts-travel-service.default"
+        ],
+        "ts-travel-service.default": [
+            "ts-station-service.default"
+        ],
+        "ts-station-service.default": [
+            "ts-ticketinfo-service.default",
+            "ts-station-service.default"
+        ],
+        "ts-ticketinfo-service.default": [
+            "ts-seat-service.default"
+        ],
+        "ts-seat-service.default": [
+            "ts-order-service.default"
+        ],
+        "ts-order-service.default": [
+            "ts-consign-service.default",
+            "ts-assurance-service.default",
+            "ts-food-service.default",
+            "ts-user-service.default"
+        ],
+        "ts-assurance-service.default": [
+            "ts-consign-service.default",
+            "ts-food-service.default",
+            "ts-user-service.default"
+        ],
+        "ts-food-service.default": [
+            "ts-consign-service.default",
+            "ts-user-service.default"
+        ],
+        "ts-consign-service.default": [
+            "ts-user-service.default"
+        ],
+        "ts-user-service.default": [
+            "ts-notification-service.default"
+        ]
+    },
+    "ts-security-service.default": {
+        "ts-order-service.default": [
+            "ts-order-other-service.default"
+        ]
+    },
+    "ts-order-other-service.default": {},
+    "ts-user-service.default": {},
+    "ts-notification-service.default": {},
+    "ts-consign-service.default": {},
+    "ts-consign-price-service.default": {},
+    "ts-preserve-other-service.default": {
+        "ts-security-service.default": [
+            "ts-contacts-service.default"
+        ],
+        "ts-contacts-service.default": [
+            "ts-travel2-service.default"
+        ],
+        "ts-travel2-service.default": [
+            "ts-station-service.default"
+        ],
+        "ts-station-service.default": [
+            "ts-ticketinfo-service.default",
+            "ts-station-service.default"
+        ],
+        "ts-ticketinfo-service.default": [
+            "ts-seat-service.default"
+        ],
+        "ts-seat-service.default": [
+            "ts-order-other-service.default"
+        ],
+        "ts-order-other-service.default": [
+            "ts-consign-service.default",
+            "ts-assurance-service.default",
+            "ts-food-service.default",
+            "ts-user-service.default"
+        ],
+        "ts-assurance-service.default": [
+            "ts-consign-service.default",
+            "ts-food-service.default",
+            "ts-user-service.default"
+        ],
+        "ts-food-service.default": [
+            "ts-consign-service.default",
+            "ts-user-service.default"
+        ],
+        "ts-consign-service.default": [
+            "ts-user-service.default"
+        ],
+        "ts-user-service.default": [
+            "ts-notification-service.default"
+        ]
+    },
+    "ts-cancel-service.default": {
+        "ts-order-service.default": [
+            "ts-order-other-service.default"
+        ],
+        "ts-order-other-service.default": [
+            "ts-inside-payment-service.default",
+            "ts-order-other-service.default"
+        ]
+    },
+    "ts-inside-payment-service.default": {},
+    "ts-execute-service.default": {
+        "ts-order-service.default": [
+            "ts-order-other-service.default"
+        ]
+    },
+    "ts-rebook-service.default": {}
+}

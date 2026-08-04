@@ -1,0 +1,17 @@
+{
+    "past": 360,
+    "interval": 30,
+    "prometheus_host": "http://localhost:30224",
+    "save_dir": "./metric_fetch/metrics/autoscaling/",
+    "namespace": "default",
+    "services": ["ts-route-service", "ts-travel-plan-service", "ts-assurance-service", "ts-execute-service", "ts-inside-payment-service", "ts-config-service", "ts-food-service", "ts-food-map-service", "ts-consign-price-service", "ts-payment-service", "ts-preserve-service", "ts-user-service", "ts-auth-service", "ts-price-service", "ts-contacts-service", "ts-security-service", "ts-order-service", "ts-rebook-service", "ts-ticketinfo-service", "ts-order-other-service", "ts-station-service", "ts-basic-service", "ts-preserve-other-service", "ts-cancel-service", "ts-ui-dashboard", "ts-travel-service", "ts-route-plan-service", "ts-train-service", "ts-travel2-service", "ts-admin-basic-info-service", "ts-consign-service", "ts-notification-service", "ts-seat-service"],
+    "metrics": ["pod", "cpu", "res", "req"],
+    "data_dir": "./dataset/data/autoscaling.npz",
+    "adj_mx": "./dataset/adj_mx.json",
+    "lape_dim": 8,
+    "checkpoint": "./checkpoints/trainticket.pt",
+    "scale": "pod",
+    "max_pod": 10,
+    "min_pod": 1,
+    "scale_interval": 720
+}
